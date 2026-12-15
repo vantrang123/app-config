@@ -1,6 +1,6 @@
 {
-  "version": "8.15.0",
-  "force_update": false,
-  "build_number": 132,
-  "app_package_name": "com.lifesolutions.musictube"
+  "version": "9.0.0",
+  "force_update": true,
+  "build_number": 133,
+  "app_package_name": "com.lifesolutions.tubemusic"
 }
